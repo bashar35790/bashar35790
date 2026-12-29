@@ -25,7 +25,7 @@ Frontend & MERN Stack Developer  👋 | Expert in JavaScript, React.js, React Na
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
 
- <a href="https://wa.me/8801833487527" target="_blank">
+ <a href="https://wa.me/8801833487526" target="_blank">
   <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
